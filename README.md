@@ -128,5 +128,6 @@ MIT — see [LICENSE](./LICENSE).
 
 ## Contributors
 
-- **Initial author & engineering:** `kamran22333` (`kamranbashir9922@gmail.com`) — see `git log` for full authorship
+- **Initial author:** Fajr Jan ([@faaajjjrrr](https://github.com/faaajjjrrr))
+- **Contributor:** Kamran Bashir (`kamranbashirb@gmail.com`)
 - **Handoff & GitHub upload instructions:** [GITHUB_HANDOFF.md](./GITHUB_HANDOFF.md)
