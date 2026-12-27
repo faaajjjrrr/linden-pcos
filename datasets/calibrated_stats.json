@@ -1,0 +1,356 @@
+{
+  "sources": {
+    "nhanes_2017_2018": {
+      "license": "Public Domain (U.S. CDC)",
+      "files": [
+        "DEMO_J.XPT",
+        "GHB_J.XPT",
+        "GLU_J.XPT",
+        "INS_J.XPT",
+        "RHQ_J.XPT"
+      ]
+    },
+    "pcos_clinical_kerala_mirror": {
+      "url": "https://github.com/ranilakshmi/PCOS-Prediction",
+      "rows": 541
+    }
+  },
+  "nhanes": {
+    "female_18_45_count": 1301,
+    "fasting_insulin_uIU_mL": {
+      "n": 541,
+      "mean": 14.065,
+      "sd": 15.904,
+      "p10": 4.24,
+      "p25": 6.33,
+      "p50": 9.75,
+      "p75": 16.75,
+      "p90": 27.06
+    },
+    "fasting_glucose_mg_dL": {
+      "n": 549,
+      "mean": 100.639,
+      "sd": 19.731,
+      "p10": 87.0,
+      "p25": 91.0,
+      "p50": 97.0,
+      "p75": 105.0,
+      "p90": 114.0
+    },
+    "hba1c_pct": {
+      "n": 1162,
+      "mean": 5.387,
+      "sd": 0.618,
+      "p10": 4.9,
+      "p25": 5.1,
+      "p50": 5.3,
+      "p75": 5.5,
+      "p90": 5.8
+    },
+    "homa_ir": {
+      "n": 541,
+      "mean": 3.789,
+      "sd": 6.063,
+      "p10": 0.942,
+      "p25": 1.468,
+      "p50": 2.287,
+      "p75": 4.189,
+      "p90": 7.305
+    }
+  },
+  "pcosClinical": {
+    "total_rows": 541,
+    "pcos_positive_rows": 177,
+    "control_rows": 364,
+    "columns_sample": [
+      "Sl. No",
+      "Patient File No.",
+      "PCOS (Y/N)",
+      "Age (yrs)",
+      "Weight (Kg)",
+      "Height(Cm)",
+      "BMI",
+      "Blood Group",
+      "Pulse rate(bpm)",
+      "RR (breaths/min)",
+      "Hb(g/dl)",
+      "Cycle(R/I)",
+      "Cycle length(days)",
+      "Marraige Status (Yrs)",
+      "Pregnant(Y/N)",
+      "No. of aborptions",
+      "I   beta-HCG(mIU/mL)",
+      "II    beta-HCG(mIU/mL)",
+      "FSH(mIU/mL)",
+      "LH(mIU/mL)"
+    ],
+    "pcos_cycle_length_days": {
+      "n": 177,
+      "mean": 4.559,
+      "sd": 1.821,
+      "p10": 2.0,
+      "p25": 3.0,
+      "p50": 5.0,
+      "p75": 5.0,
+      "p90": 7.0
+    },
+    "control_cycle_length_days": {
+      "n": 364,
+      "mean": 5.126,
+      "sd": 1.264,
+      "p10": 4.0,
+      "p25": 5.0,
+      "p50": 5.0,
+      "p75": 6.0,
+      "p90": 6.0
+    },
+    "pcos_fsh_mIU_mL": {
+      "n": 177,
+      "mean": 5.175,
+      "sd": 5.745,
+      "p10": 2.16,
+      "p25": 3.23,
+      "p50": 4.48,
+      "p75": 5.76,
+      "p90": 7.084
+    },
+    "control_fsh_mIU_mL": {
+      "n": 364,
+      "mean": 19.186,
+      "sd": 264.544,
+      "p10": 2.242,
+      "p25": 3.397,
+      "p50": 5.01,
+      "p75": 6.56,
+      "p90": 8.045
+    },
+    "pcos_lh_mIU_mL": {
+      "n": 177,
+      "mean": 14.402,
+      "sd": 151.479,
+      "p10": 0.452,
+      "p25": 1.0,
+      "p50": 2.22,
+      "p75": 4.3,
+      "p90": 6.66
+    },
+    "control_lh_mIU_mL": {
+      "n": 364,
+      "mean": 2.613,
+      "sd": 2.104,
+      "p10": 0.41,
+      "p25": 1.03,
+      "p50": 2.305,
+      "p75": 3.603,
+      "p90": 4.964
+    },
+    "pcos_amh_ng_mL": {
+      "n": 177,
+      "mean": 7.845,
+      "sd": 7.791,
+      "p10": 1.0,
+      "p25": 2.6,
+      "p50": 5.9,
+      "p75": 10.2,
+      "p90": 17.72
+    },
+    "control_amh_ng_mL": {
+      "n": 363,
+      "mean": 4.541,
+      "sd": 4.291,
+      "p10": 1.0,
+      "p25": 1.9,
+      "p50": 3.2,
+      "p75": 5.335,
+      "p90": 10.0
+    },
+    "pcos_tsh_mIU_L": {
+      "n": 177,
+      "mean": 2.927,
+      "sd": 2.823,
+      "p10": 0.884,
+      "p25": 1.57,
+      "p50": 2.31,
+      "p75": 3.51,
+      "p90": 5.0
+    },
+    "control_tsh_mIU_L": {
+      "n": 364,
+      "mean": 3.008,
+      "sd": 4.137,
+      "p10": 0.979,
+      "p25": 1.478,
+      "p50": 2.165,
+      "p75": 3.59,
+      "p90": 5.0
+    },
+    "pcos_prolactin_ng_mL": {
+      "n": 177,
+      "mean": 24.432,
+      "sd": 13.887,
+      "p10": 10.196,
+      "p25": 14.13,
+      "p50": 22.9,
+      "p75": 30.33,
+      "p90": 40.446
+    },
+    "control_prolactin_ng_mL": {
+      "n": 364,
+      "mean": 24.268,
+      "sd": 15.488,
+      "p10": 10.436,
+      "p25": 14.728,
+      "p50": 21.165,
+      "p75": 29.593,
+      "p90": 40.41
+    },
+    "pcos_vitamin_d_ng_mL": {
+      "n": 177,
+      "mean": 92.323,
+      "sd": 603.941,
+      "p10": 15.336,
+      "p25": 19.3,
+      "p50": 25.45,
+      "p75": 33.7,
+      "p90": 46.358
+    },
+    "control_vitamin_d_ng_mL": {
+      "n": 364,
+      "mean": 29.295,
+      "sd": 12.376,
+      "p10": 16.49,
+      "p25": 21.3,
+      "p50": 26.3,
+      "p75": 35.695,
+      "p90": 45.535
+    },
+    "cycle_length_raw_note": "Verify units before using directly as Bayesian prior\u2014some public Kerala mirrors store integer days while others hold truncated/month-encoded values."
+  },
+  "bbtWearable": {
+    "zenodo_id": 20160611,
+    "file": "temperature_ovulation_dataset.csv",
+    "rows": 39707,
+    "columns": [
+      "subject_id",
+      "measurement_timestamp",
+      "temperature_celsius",
+      "ovulation_timestamp"
+    ],
+    "license": "cc-by-4.0",
+    "temp_summary": {
+      "n": 39707,
+      "p10": 36.32,
+      "p25": 36.41,
+      "p50": 36.5,
+      "p75": 36.57,
+      "p90": 36.68
+    }
+  },
+  "nhanesStrictFasting": {
+    "cycle_2017_2018_females_18_45": 1301,
+    "strict_fasting_8h_count": 682,
+    "fasting_insulin_uIU_mL": {
+      "n": 521,
+      "p10": 4.2,
+      "p25": 6.33,
+      "p50": 9.75,
+      "p75": 16.33,
+      "p90": 26.4
+    },
+    "fasting_glucose_mg_dL": {
+      "n": 529,
+      "p10": 87.0,
+      "p25": 91.0,
+      "p50": 97.0,
+      "p75": 104.0,
+      "p90": 114.0
+    },
+    "hba1c_pct": {
+      "n": 1162,
+      "p10": 4.9,
+      "p25": 5.1,
+      "p50": 5.3,
+      "p75": 5.5,
+      "p90": 5.8
+    },
+    "homa_ir": {
+      "n": 521,
+      "p10": 0.94,
+      "p25": 1.47,
+      "p50": 2.29,
+      "p75": 4.15,
+      "p90": 6.95
+    },
+    "cycle_2015_2016_hormones": {
+      "total_testosterone_ng_dL": {
+        "n": 1309,
+        "p10": 12.3,
+        "p25": 16.8,
+        "p50": 23.8,
+        "p75": 33.1,
+        "p90": 44.84
+      },
+      "shbg_nmol_L": {
+        "n": 1275,
+        "p10": 27.1,
+        "p25": 39.14,
+        "p50": 60.37,
+        "p75": 96.53,
+        "p90": 181.52
+      }
+    },
+    "by_regular_periods_RHQ031": {
+      "regular_12mo_homa_ir": {
+        "n": 433,
+        "p10": 0.93,
+        "p25": 1.53,
+        "p50": 2.37,
+        "p75": 4.19,
+        "p90": 7.26
+      },
+      "not_regular_12mo_homa_ir": {
+        "n": 46,
+        "p10": 1.02,
+        "p25": 1.4,
+        "p50": 1.94,
+        "p75": 3.7,
+        "p90": 5.82
+      },
+      "regular_12mo_insulin": {
+        "n": 433,
+        "p10": 4.13,
+        "p25": 6.47,
+        "p50": 9.95,
+        "p75": 16.52,
+        "p90": 26.98
+      },
+      "not_regular_12mo_insulin": {
+        "n": 46,
+        "p10": 4.48,
+        "p25": 5.85,
+        "p50": 7.97,
+        "p75": 13.72,
+        "p90": 22.91
+      }
+    }
+  },
+  "mendeleyMetadata": {
+    "doi": null,
+    "name": null,
+    "files": []
+  },
+  "bbtEmpiricalShift": {
+    "total_rows": 39707,
+    "unique_subjects": 59,
+    "subjects_with_ov_label": 59,
+    "cycles_evaluated": 59,
+    "follicular_mean_c": 36.473,
+    "follicular_sd_c": 0.069,
+    "luteal_mean_c": 36.522,
+    "luteal_sd_c": 0.085,
+    "shift_mean_c": 0.049,
+    "shift_median_c": 0.05,
+    "shift_sd_c": 0.058,
+    "shift_pct_positive": 84.7
+  }
+}

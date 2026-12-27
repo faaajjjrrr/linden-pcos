@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "Linden",
+    "slug": "linden-pcos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FBF8F3",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.linden.pcos",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Unlock your private PCOS health journal with Face ID.",
+        "NSPhotoLibraryUsageDescription": "Select lab report photos to import values into your private lab vault."
+      }
+    },
+    "android": {
+      "package": "app.linden.pcos",
+      "adaptiveIcon": {
+        "backgroundColor": "#EEF2EC",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "name": "Linden — PCOS Companion",
+      "shortName": "Linden",
+      "themeColor": "#4F6F5B",
+      "backgroundColor": "#FBF8F3",
+      "display": "standalone"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-local-authentication",
+      "expo-sharing",
+      "expo-notifications",
+      "expo-image-picker"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "1e19d322-284c-49ea-a0b4-72d631eb8a5a"
+      }
+    },
+    "owner": "kamran22333"
+  }
+}
