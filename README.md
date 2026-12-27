@@ -52,7 +52,6 @@ linden-pcos/
 │   ├── types/                    # Strict TypeScript models
 │   └── utils/                    # Cycle/Bayesian/HMM/Ridge/prediction/lab/crypto/export engines
 ├── CONTRIBUTING.md               # Contribution guidelines & verification steps
-├── GITHUB_HANDOFF.md             # Guide to uploading with preserved commit authorship
 └── STORE_LAUNCH_CHECKLIST.md     # Clinical, privacy, security & store review checklist
 ```
 
@@ -130,4 +129,3 @@ MIT — see [LICENSE](./LICENSE).
 
 - **Initial author:** Fajr Jan ([@faaajjjrrr](https://github.com/faaajjjrrr))
 - **Contributor:** Kamran Bashir (`kamranbashirb@gmail.com`)
-- **Handoff & GitHub upload instructions:** [GITHUB_HANDOFF.md](./GITHUB_HANDOFF.md)
